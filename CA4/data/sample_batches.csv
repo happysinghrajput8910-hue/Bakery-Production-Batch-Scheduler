@@ -1,0 +1,13 @@
+id,name,item,qty,shift,price,type,value
+101,Morning Bread,Bread,120,M,22.50,R,2700.00
+102,Butter Croissant,Croissant,80,M,35.00,P,3080.00
+103,Chocolate Cake,Cake,40,E,250.00,P,11000.00
+104,Whole Wheat Loaf,Bread,150,M,30.00,R,4500.00
+105,Veg Puff,Puff,200,E,12.00,R,2400.00
+106,Cream Bun,Bun,90,E,15.50,R,1395.00
+107,Birthday Cake,Cake,15,N,480.00,P,7920.00
+108,Garlic Bread,Bread,60,N,45.00,R,2700.00
+109,Rusk Pack,Rusk,300,M,18.00,R,5400.00
+110,Cheese Pizza Base,Pizza Base,110,E,28.00,R,3080.00
+111,Plum Cake,Cake,35,N,320.00,P,12320.00
+112,Almond Cookies,Cookies,250,M,9.50,P,2612.50
